@@ -1,0 +1,33 @@
+{
+ "repo": "3400-suriname-apis-for-agents-by-agentpopulation",
+ "title": "Suriname API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 3413,
+ "unique_urls": 3413,
+ "services": 13,
+ "formats": {
+  "json": 3413
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 3278,
+  "Government & Open Data": 135
+ },
+ "tested_range": {
+  "min": "2026-12-17",
+  "max": "2026-12-25"
+ },
+ "selection_rule": "rows where `country` is `SR` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/Suriname_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 3413
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
